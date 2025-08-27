@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Luxora-v1</string>
+    <string name="user_name">User name</string>
+    <string name="pass">Password</string>
+    <string name="login">Login</string>
+    <string name="register">register</string>
+    <string name="home_text1">My home</string>
+    <string name="app_logo_description">App Logo</string>
+
+    <string name="app_logo">App Logo</string>
+    <string name="title_home">My Home</string>
+    <string name="air_conditioner">Air Conditioner</string>
+    <string name="smart_tv_button">Smart TV</string>
+    <string name="lights_button">Lights</string>
+    <string name="air_purifier_button">Air Purifier</string>
+    <string name="ac">Air Conditioner</string>
+    <string name="smart_blinds">Smart Blinds</string>
+    <string name="tv">TV</string>
+    <string name="tv_label">Television</string>
+    <string name="tv_switch">TV Switch</string>
+    <string name="air_conditioner_button">Air Conditioner Switch</string>
+    <string name="lights">Lights</string>
+    <string name="air_purifier">Air Purifier</string>
+    <string name="username">Hi, Ransilu</string>
+    <string name="frequents">Frequently used</string>
+    <string name="settings_page_heading">Settings</string>
+
+</resources>
